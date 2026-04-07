@@ -1,0 +1,19 @@
+@charset "UTF-8";
+ .TaskTable {
+    
+   background-color: #F5F5DC;
+   border: 2px;
+   width : 1000px;
+    /* centers text & buttons inside */
+}
+
+
+ 
+  body{
+ 	background-color : orange;
+ 	text-align: center;
+  }
+ 
+ marquee{
+ background-color : #F5F5DC;
+ }

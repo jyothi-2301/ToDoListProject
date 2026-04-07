@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>Tasks</display-name>
+  <servlet>
+  <servlet-name>CreateTask</servlet-name>
+  <servlet-class>com.todolist.CreateTask</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>CreateTask</servlet-name>
+  <url-pattern>/CreateTask</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>ViewTasks</servlet-name>
+  <servlet-class>com.todolist.ViewTasks</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>ViewTasks</servlet-name>
+  <url-pattern>/ViewTasks</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>DeleteTask</servlet-name>
+  <servlet-class>com.todolist.DeleteTask</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>DeleteTask</servlet-name>
+  <url-pattern>/DeleteTask</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>Delete</servlet-name>
+  <servlet-class>com.todolist.Delete</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>Delete</servlet-name>
+  <url-pattern>/Delete</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>TaskCompleted</servlet-name>
+  <servlet-class>com.todolist.TaskCompleted</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>TaskCompleted</servlet-name>
+  <url-pattern>/TaskCompleted</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>TaskCompleted2</servlet-name>
+  <servlet-class>com.todolist.TaskCompleted2</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>TaskCompleted2</servlet-name>
+  <url-pattern>/TaskCompleted2</url-pattern>
+  </servlet-mapping>
+</web-app>
